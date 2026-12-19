@@ -1,0 +1,65 @@
+Dec 18 08:00:39 lab-server sshd[2000]: Failed password for ana from 192.0.2.11 port 19048 ssh2
+Dec 18 08:00:47 lab-server sshd[2001]: Accepted password for ana from 192.0.2.11 port 17073 ssh2
+Dec 18 08:12:47 lab-server sshd[2002]: Accepted password for luis from 192.0.2.18 port 7741 ssh2
+Dec 18 08:24:27 lab-server sshd[2003]: Accepted password for ana from 192.0.2.47 port 3106 ssh2
+Dec 18 08:30:00 lab-server sshd[2004]: Failed password for root from 198.51.100.77 port 5187 ssh2
+Dec 18 08:36:13 lab-server sshd[2005]: Accepted password for ana from 192.0.2.15 port 16271 ssh2
+Dec 18 08:48:12 lab-server sshd[2006]: Accepted password for ana from 192.0.2.45 port 47949 ssh2
+Dec 18 09:00:00 lab-server sshd[2007]: Failed password for deploy from 203.0.113.45 port 62408 ssh2
+Dec 18 09:00:05 lab-server sshd[2008]: Failed password for deploy from 203.0.113.45 port 45820 ssh2
+Dec 18 09:00:10 lab-server sshd[2009]: Failed password for deploy from 203.0.113.45 port 43493 ssh2
+Dec 18 09:00:15 lab-server sshd[2010]: Failed password for deploy from 203.0.113.45 port 5703 ssh2
+Dec 18 09:00:20 lab-server sshd[2011]: Failed password for deploy from 203.0.113.45 port 40944 ssh2
+Dec 18 09:00:25 lab-server sshd[2012]: Failed password for deploy from 203.0.113.45 port 42637 ssh2
+Dec 18 09:00:28 lab-server sshd[2013]: Accepted password for deploy from 192.0.2.24 port 39642 ssh2
+Dec 18 09:00:30 lab-server sshd[2014]: Failed password for deploy from 203.0.113.45 port 12239 ssh2
+Dec 18 09:00:35 lab-server sshd[2015]: Failed password for deploy from 203.0.113.45 port 36029 ssh2
+Dec 18 09:00:40 lab-server sshd[2016]: Failed password for deploy from 203.0.113.45 port 48808 ssh2
+Dec 18 09:00:45 lab-server sshd[2017]: Failed password for deploy from 203.0.113.45 port 17067 ssh2
+Dec 18 09:00:50 lab-server sshd[2018]: Failed password for deploy from 203.0.113.45 port 11732 ssh2
+Dec 18 09:00:55 lab-server sshd[2019]: Failed password for deploy from 203.0.113.45 port 31318 ssh2
+Dec 18 09:01:15 lab-server sshd[2020]: Accepted password for deploy from 203.0.113.45 port 25891 ssh2
+Dec 18 09:12:48 lab-server sshd[2021]: Accepted password for marta from 192.0.2.10 port 53834 ssh2
+Dec 18 09:15:00 lab-server sshd[2022]: Failed password for root from 198.51.100.77 port 26240 ssh2
+Dec 18 09:24:19 lab-server sshd[2023]: Failed password for luis from 192.0.2.54 port 23322 ssh2
+Dec 18 09:24:27 lab-server sshd[2024]: Accepted password for luis from 192.0.2.54 port 19234 ssh2
+Dec 18 09:36:48 lab-server sshd[2025]: Accepted password for luis from 192.0.2.23 port 23083 ssh2
+Dec 18 09:48:24 lab-server sshd[2026]: Accepted password for ana from 192.0.2.15 port 7362 ssh2
+Dec 18 10:00:00 lab-server sshd[2027]: Failed password for invalid user test from 198.51.100.23 port 61670 ssh2
+Dec 18 10:00:00 lab-server sshd[2028]: Failed password for root from 198.51.100.77 port 26033 ssh2
+Dec 18 10:00:03 lab-server sshd[2029]: Failed password for invalid user ubuntu from 198.51.100.23 port 15416 ssh2
+Dec 18 10:00:06 lab-server sshd[2030]: Failed password for invalid user test from 198.51.100.23 port 56261 ssh2
+Dec 18 10:00:09 lab-server sshd[2031]: Failed password for root from 198.51.100.23 port 16034 ssh2
+Dec 18 10:00:12 lab-server sshd[2032]: Failed password for root from 198.51.100.23 port 53783 ssh2
+Dec 18 10:00:15 lab-server sshd[2033]: Failed password for invalid user test from 198.51.100.23 port 27314 ssh2
+Dec 18 10:00:18 lab-server sshd[2034]: Failed password for invalid user test from 198.51.100.23 port 5361 ssh2
+Dec 18 10:00:21 lab-server sshd[2035]: Failed password for invalid user admin from 198.51.100.23 port 60867 ssh2
+Dec 18 10:00:24 lab-server sshd[2036]: Failed password for invalid user ubuntu from 198.51.100.23 port 58457 ssh2
+Dec 18 10:00:27 lab-server sshd[2037]: Failed password for invalid user test from 198.51.100.23 port 14958 ssh2
+Dec 18 10:00:30 lab-server sshd[2038]: Failed password for invalid user oracle from 198.51.100.23 port 26952 ssh2
+Dec 18 10:00:33 lab-server sshd[2039]: Failed password for invalid user oracle from 198.51.100.23 port 10387 ssh2
+Dec 18 10:00:36 lab-server sshd[2040]: Failed password for invalid user test from 198.51.100.23 port 10174 ssh2
+Dec 18 10:00:38 lab-server sshd[2041]: Accepted password for marta from 192.0.2.32 port 18359 ssh2
+Dec 18 10:00:39 lab-server sshd[2042]: Failed password for invalid user admin from 198.51.100.23 port 49847 ssh2
+Dec 18 10:00:42 lab-server sshd[2043]: Failed password for invalid user ubuntu from 198.51.100.23 port 36346 ssh2
+Dec 18 10:00:45 lab-server sshd[2044]: Failed password for invalid user test from 198.51.100.23 port 49980 ssh2
+Dec 18 10:00:48 lab-server sshd[2045]: Failed password for invalid user ubuntu from 198.51.100.23 port 29101 ssh2
+Dec 18 10:00:51 lab-server sshd[2046]: Failed password for invalid user ubuntu from 198.51.100.23 port 27199 ssh2
+Dec 18 10:00:54 lab-server sshd[2047]: Failed password for invalid user test from 198.51.100.23 port 15397 ssh2
+Dec 18 10:00:57 lab-server sshd[2048]: Failed password for invalid user admin from 198.51.100.23 port 34416 ssh2
+Dec 18 10:01:00 lab-server sshd[2049]: Failed password for invalid user oracle from 198.51.100.23 port 6981 ssh2
+Dec 18 10:01:03 lab-server sshd[2050]: Failed password for root from 198.51.100.23 port 57457 ssh2
+Dec 18 10:01:06 lab-server sshd[2051]: Failed password for root from 198.51.100.23 port 11040 ssh2
+Dec 18 10:01:09 lab-server sshd[2052]: Failed password for invalid user admin from 198.51.100.23 port 52933 ssh2
+Dec 18 10:01:12 lab-server sshd[2053]: Failed password for invalid user oracle from 198.51.100.23 port 40110 ssh2
+Dec 18 10:12:29 lab-server sshd[2054]: Accepted password for ana from 192.0.2.56 port 36166 ssh2
+Dec 18 10:24:05 lab-server sshd[2055]: Accepted password for ana from 192.0.2.34 port 37202 ssh2
+Dec 18 10:36:39 lab-server sshd[2056]: Accepted password for marta from 192.0.2.50 port 59052 ssh2
+Dec 18 10:45:00 lab-server sshd[2057]: Failed password for root from 198.51.100.77 port 40076 ssh2
+Dec 18 10:48:04 lab-server sshd[2058]: Failed password for marta from 192.0.2.46 port 47198 ssh2
+Dec 18 10:48:12 lab-server sshd[2059]: Accepted password for marta from 192.0.2.46 port 5582 ssh2
+Dec 18 11:00:14 lab-server sshd[2060]: Accepted password for ana from 192.0.2.52 port 51687 ssh2
+Dec 18 11:12:54 lab-server sshd[2061]: Accepted password for marta from 192.0.2.15 port 16280 ssh2
+Dec 18 11:24:17 lab-server sshd[2062]: Accepted password for ana from 192.0.2.34 port 30738 ssh2
+Dec 18 11:36:23 lab-server sshd[2063]: Accepted password for marta from 192.0.2.20 port 24307 ssh2
+Dec 18 11:48:17 lab-server sshd[2064]: Accepted password for luis from 192.0.2.52 port 47018 ssh2
