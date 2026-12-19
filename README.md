@@ -98,6 +98,14 @@ $ soc-wazuh --mock --status active
 2 agentes
 ```
 
+Contra la API real de Wazuh 5.0.0, con la IP redactada:
+
+```console
+$ soc-wazuh --status active
+001   lab-endpoint         [REDACTADA]      active
+1 agentes
+```
+
 Informes de ejemplo: [Markdown](sample_data/example_report.md), [JSON](sample_data/example_report.json) y [HTML](sample_data/example_report.html) (descárgalo para verlo en el navegador).
 
 ## Consultas en línea (opcional)
@@ -111,7 +119,7 @@ soc-wazuh --status active --status disconnected
 
 - A VirusTotal solo se envía el hash, nunca el archivo. Que no conozca un hash no significa que el archivo sea seguro.
 - Las IPs privadas o reservadas no se envían a AbuseIPDB.
-- El cliente de Wazuh sigue la especificación de la API 5.0.0 y está probado con respuestas simuladas, todavía no contra un servidor real.
+- El cliente de Wazuh está validado contra un servidor Wazuh 5.0.0 real, en un [laboratorio propio](https://github.com/noraem2/mini-soc-wazuh-docker) con un agente: autenticación JWT y certificado comprobado con su CA. Las pruebas automáticas usan respuestas simuladas.
 
 | Código de salida | Significado |
 |---|---|
