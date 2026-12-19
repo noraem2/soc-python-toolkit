@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Informe de triaje SSH</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1b2330;--muted:#5a6575;--line:#dde2e9;
+--critical:#b3202c;--high:#a84a00;--medium:#7a5c00}
+@media(prefers-color-scheme:dark){:root{--bg:#12161d;--card:#1b212b;--ink:#e8ecf2;
+--muted:#a3aebd;--line:#313a48;--critical:#ff8a8f;--high:#ffae70;--medium:#eccb5c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:60rem;margin:auto;padding:1.5rem 1rem 3rem}
+h1{font-size:1.6rem;margin:0}h2{font-size:1.15rem;margin:2rem 0 .75rem}
+.muted{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.75rem;margin:0}
+.stats div,article{background:var(--card);border:1px solid var(--line);border-radius:.5rem}
+.stats div{padding:.75rem 1rem}
+dt{color:var(--muted);font-size:.875rem}dd{margin:0;overflow-wrap:anywhere}
+.stats dd{font-size:1.5rem;font-weight:600}
+article{padding:1rem;margin-bottom:.75rem}
+article h3{margin:0 0 .25rem;font-size:1.05rem;overflow-wrap:anywhere}
+article p{margin:.25rem 0;overflow-wrap:anywhere}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.5rem 1rem;
+margin:.75rem 0}
+.sev{font-weight:700}.critical{color:var(--critical)}.high{color:var(--high)}
+.medium{color:var(--medium)}a{color:inherit}
+@media print{article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<h1>Informe de triaje SSH</h1>
+<p class="muted">Origen: auth.log · Generado:
+2026-12-19T14:23:49+00:00</p>
+<dl class="stats"><div><dt>Críticas</dt><dd>1</dd></div><div><dt>Altas</dt><dd>1</dd></div><div><dt>Medias</dt><dd>1</dd></div><div><dt>Logins fallidos</dt><dd>44</dd></div><div><dt>Logins correctos</dt><dd>21</dd></div><div><dt>IPs distintas</dt><dd>19</dd></div></dl>
+<h2>Alertas</h2>
+<article><h3><span class="sev critical">CRITICAL</span> 203.0.113.45</h3><p>Login correcto de &#x27;deploy&#x27; tras fuerza bruta</p><dl class="details"><div><dt>Intentos fallidos</dt><dd>12</dd></div><div><dt>Usuarios atacados</dt><dd>deploy</dd></div><div><dt>Primer evento</dt><dd>2026-12-18T09:00:00</dd></div><div><dt>Último evento</dt><dd>2026-12-18T09:01:15</dd></div><div><dt>Cuenta comprometida</dt><dd>deploy</dd></div></dl><p><strong>Acción:</strong> Aislar el equipo, bloquear la IP, revocar sesiones y rotar credenciales.</p><p class="muted">MITRE ATT&amp;CK: T1110 Brute Force</p></article><article><h3><span class="sev high">HIGH</span> 198.51.100.23</h3><p>Fuerza bruta: 25 fallos en 10 min</p><dl class="details"><div><dt>Intentos fallidos</dt><dd>25</dd></div><div><dt>Usuarios atacados</dt><dd>test, ubuntu, root, admin, oracle</dd></div><div><dt>Primer evento</dt><dd>2026-12-18T10:00:00</dd></div><div><dt>Último evento</dt><dd>2026-12-18T10:01:12</dd></div></dl><p><strong>Acción:</strong> Bloquear la IP y comprobar que no hubo accesos desde otros orígenes.</p><p class="muted">MITRE ATT&amp;CK: T1110 Brute Force</p></article><article><h3><span class="sev medium">MEDIUM</span> 198.51.100.77</h3><p>4 fallos sin llegar al umbral de fuerza bruta</p><dl class="details"><div><dt>Intentos fallidos</dt><dd>4</dd></div><div><dt>Usuarios atacados</dt><dd>root</dd></div><div><dt>Primer evento</dt><dd>2026-12-18T08:30:00</dd></div><div><dt>Último evento</dt><dd>2026-12-18T10:45:00</dd></div></dl><p><strong>Acción:</strong> Vigilar la IP y confirmar con el usuario si fue un error.</p><p class="muted">MITRE ATT&amp;CK: T1110 Brute Force</p></article>
+</main>
+</body>
+</html>

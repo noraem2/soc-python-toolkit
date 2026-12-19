@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-19T14:23:49+00:00",
+  "source": "auth.log",
+  "parameters": {
+    "threshold": 5,
+    "window_minutes": 10,
+    "medium_threshold": 3
+  },
+  "summary": {
+    "lines": 65,
+    "failed_logins": 44,
+    "accepted_logins": 21,
+    "invalid_lines": 0,
+    "unique_ips": 19,
+    "severities": {
+      "CRITICAL": 1,
+      "HIGH": 1,
+      "MEDIUM": 1
+    },
+    "top_failed_ips": [
+      [
+        "198.51.100.23",
+        25
+      ],
+      [
+        "203.0.113.45",
+        12
+      ],
+      [
+        "198.51.100.77",
+        4
+      ],
+      [
+        "192.0.2.11",
+        1
+      ],
+      [
+        "192.0.2.54",
+        1
+      ]
+    ],
+    "top_failed_users": [
+      [
+        "deploy",
+        12
+      ],
+      [
+        "root",
+        8
+      ],
+      [
+        "test",
+        8
+      ],
+      [
+        "ubuntu",
+        5
+      ],
+      [
+        "admin",
+        4
+      ]
+    ]
+  },
+  "alerts": [
+    {
+      "severity": "CRITICAL",
+      "ip": "203.0.113.45",
+      "reason": "Login correcto de 'deploy' tras fuerza bruta",
+      "mitre": {
+        "id": "T1110",
+        "name": "Brute Force",
+        "url": "https://attack.mitre.org/techniques/T1110/"
+      },
+      "failed_attempts": 12,
+      "peak_in_window": 12,
+      "targeted_users": [
+        "deploy"
+      ],
+      "compromised_user": "deploy",
+      "compromised_at": "2026-12-18T09:01:15",
+      "first_seen": "2026-12-18T09:00:00",
+      "last_seen": "2026-12-18T09:01:15"
+    },
+    {
+      "severity": "HIGH",
+      "ip": "198.51.100.23",
+      "reason": "Fuerza bruta: 25 fallos en 10 min",
+      "mitre": {
+        "id": "T1110",
+        "name": "Brute Force",
+        "url": "https://attack.mitre.org/techniques/T1110/"
+      },
+      "failed_attempts": 25,
+      "peak_in_window": 25,
+      "targeted_users": [
+        "test",
+        "ubuntu",
+        "root",
+        "admin",
+        "oracle"
+      ],
+      "compromised_user": null,
+      "compromised_at": null,
+      "first_seen": "2026-12-18T10:00:00",
+      "last_seen": "2026-12-18T10:01:12"
+    },
+    {
+      "severity": "MEDIUM",
+      "ip": "198.51.100.77",
+      "reason": "4 fallos sin llegar al umbral de fuerza bruta",
+      "mitre": {
+        "id": "T1110",
+        "name": "Brute Force",
+        "url": "https://attack.mitre.org/techniques/T1110/"
+      },
+      "failed_attempts": 4,
+      "peak_in_window": 1,
+      "targeted_users": [
+        "root"
+      ],
+      "compromised_user": null,
+      "compromised_at": null,
+      "first_seen": "2026-12-18T08:30:00",
+      "last_seen": "2026-12-18T10:45:00"
+    }
+  ]
+}
