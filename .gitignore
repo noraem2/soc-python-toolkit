@@ -1,0 +1,33 @@
+# Secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+
+# Entornos y artefactos de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs e informes: pueden contener datos reales
+*.log
+!sample_data/auth.log
+reports/
+reporte_alertas.*
+
+# Notas locales
+tasks/
+GUIA_DEFENSA_LOCAL.md
+.vscode/
+.idea/

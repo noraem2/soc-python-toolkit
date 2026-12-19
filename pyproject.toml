@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soc-python-toolkit"
+version = "0.1.0"
+description = "Herramientas de triaje SOC en Python: logs SSH, IOCs, demonios y API de Wazuh"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8", "bandit>=1.8"]
+
+[project.scripts]
+soc-analyze = "soc_toolkit.log_analyzer:main"
+soc-generate = "soc_toolkit.log_generator:main"
+soc-report = "soc_toolkit.report_builder:main"
+soc-ioc = "soc_toolkit.ioc_hash_checker:main"
+soc-watchdog = "soc_toolkit.daemon_watchdog:main"
+soc-wazuh = "soc_toolkit.wazuh_api_check:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S106"]
