@@ -1,0 +1,10 @@
+# Lista de permitidos: todo lo demas (incluidos .env y .venv) queda fuera
+*
+!src
+!sample_data
+!pyproject.toml
+!requirements.txt
+!README.md
+!LICENSE
+**/__pycache__
+**/*.egg-info
